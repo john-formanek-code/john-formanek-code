@@ -1,12 +1,7 @@
 <!-- Self-contained profile artwork. Keep assets/ beside README.md. -->
 
 <p align="center">
-  <a href="https://www.ycfounder.dev/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/hero-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/hero-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" width="100%" alt="John Formanek — Code, intelligence, markets. Sunrise over an ASCII mountain range.">
-  </picture></a>
+  <a href="https://www.ycfounder.dev/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/hero-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/hero-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="John Formanek — Code, intelligence, markets. Sunrise over an ASCII mountain range."></picture></a>
 </p>
 
 <p align="center">
@@ -18,48 +13,13 @@ I'm John, a founder and systems engineer from Czechia. I build tools for checkin
 ## Ventures
 
 <p align="center">
-  <a href="https://lawielabs.com/en"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-lawie-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-lawie-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-lawie-dark.svg">
-    <img src="./assets/link-lawie-light.svg" width="49%" alt="Lawie Labs — Legal &amp; civic intelligence">
-  </picture></a>
-  <a href="https://noesea.com/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-noesea-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-noesea-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-noesea-dark.svg">
-    <img src="./assets/link-noesea-light.svg" width="49%" alt="Noesea — Digital claim verification">
-  </picture></a><br>
-  <a href="https://corthexcapital.com/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-corthex-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-corthex-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-corthex-dark.svg">
-    <img src="./assets/link-corthex-light.svg" width="49%" alt="Corthex Capital — Market liquidity research">
-  </picture></a>
-  <a href="https://www.eraivo.com/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-eraivo-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-eraivo-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-eraivo-dark.svg">
-    <img src="./assets/link-eraivo-light.svg" width="49%" alt="Eraivo — AI agent treasury controls">
-  </picture></a><br>
-  <a href="https://arcliquid.xyz/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-arcliquid-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-arcliquid-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-arcliquid-dark.svg">
-    <img src="./assets/link-arcliquid-light.svg" width="49%" alt="Arc Liquid — BTC price-touch markets">
-  </picture></a>
-  <a href="https://ceaselabs.com/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-cease-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-cease-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-cease-dark.svg">
-    <img src="./assets/link-cease-light.svg" width="49%" alt="CEASE Labs — Privacy &amp; protection R&amp;D">
-  </picture></a><br>
-  <a href="https://offchainsupply.com/"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-offchain-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/link-offchain-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-offchain-dark.svg">
-    <img src="./assets/link-offchain-light.svg" width="99%" alt="OFFCHAIN SUPPLY — First-generation technology &amp; commercialization">
-  </picture></a>
+  <a href="https://lawielabs.com/en"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-lawie-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-lawie-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-lawie-dark.svg"><img src="./assets/link-lawie-light.svg" width="49%" alt="Lawie Labs — Legal &amp; civic intelligence"></picture></a>
+  <a href="https://noesea.com/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-noesea-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-noesea-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-noesea-dark.svg"><img src="./assets/link-noesea-light.svg" width="49%" alt="Noesea — Digital claim verification"></picture></a><br>
+  <a href="https://corthexcapital.com/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-corthex-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-corthex-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-corthex-dark.svg"><img src="./assets/link-corthex-light.svg" width="49%" alt="Corthex Capital — Market liquidity research"></picture></a>
+  <a href="https://www.eraivo.com/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-eraivo-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-eraivo-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-eraivo-dark.svg"><img src="./assets/link-eraivo-light.svg" width="49%" alt="Eraivo — AI agent treasury controls"></picture></a><br>
+  <a href="https://arcliquid.xyz/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-arcliquid-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-arcliquid-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-arcliquid-dark.svg"><img src="./assets/link-arcliquid-light.svg" width="49%" alt="Arc Liquid — BTC price-touch markets"></picture></a>
+  <a href="https://ceaselabs.com/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-cease-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-cease-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-cease-dark.svg"><img src="./assets/link-cease-light.svg" width="49%" alt="CEASE Labs — Privacy &amp; protection R&amp;D"></picture></a><br>
+  <a href="https://offchainsupply.com/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/link-offchain-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/link-offchain-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/link-offchain-dark.svg"><img src="./assets/link-offchain-light.svg" width="99%" alt="OFFCHAIN SUPPLY — First-generation technology &amp; commercialization"></picture></a>
 </p>
 
 <details>
@@ -91,11 +51,4 @@ When I disappear, I'm probably plotting something bigger.
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/footer-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/footer-light-mobile.svg" />
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-static.svg" />
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/footer-light-static.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <img src="./assets/footer-light.svg" width="100%" alt="Think. Build. Learn. Repeat. The next commit is the point." />
-</picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/footer-dark-mobile.svg" /><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/footer-light-mobile.svg" /><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-static.svg" /><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/footer-light-static.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img src="./assets/footer-light.svg" width="100%" alt="Think. Build. Learn. Repeat. The next commit is the point." /></picture>
