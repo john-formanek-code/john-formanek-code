@@ -5,7 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.ycfounder.dev/">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/john-formanek-code?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/formanekfounder">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/0xjohnfx">X</a> &nbsp;·&nbsp; <a href="mailto:ceo@lawielabs.com">Email</a>
+  <a href="https://www.ycfounder.dev/"><strong>ycfounder.dev ↗</strong></a><br>
+  <a href="https://github.com/john-formanek-code?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/formanekfounder">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/0xjohnfx">X</a> &nbsp;·&nbsp; <a href="mailto:ceo@lawielabs.com">Email</a>
 </p>
 
 I'm John, a founder and systems engineer from Czechia. I build tools for checking evidence, managing how AI agents spend money, and studying how markets move.
