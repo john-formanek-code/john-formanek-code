@@ -39,7 +39,7 @@ I'm John. I'm drawn to software, artificial intelligence, and the way financial 
 
 02   /   Beyond the commit
 
-Not everything fits inside a repository.
+Not everything fits inside a repository. Six ventures, one long-term direction: building across intelligence, markets, trust, and frontier technology.
 
 <p align="center">
   <a href="https://lawielabs.com">
@@ -60,12 +60,30 @@ Not everything fits inside a repository.
       <img src="./assets/link-eraivo-light.svg" width="156" alt="Eraivo ↗" />
     </picture>
   </a>
+</p>
+<p align="center">
   <a href="https://corthexcapital.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-corthex-dark.svg" />
       <img src="./assets/link-corthex-light.svg" width="156" alt="Corthex Capital ↗" />
     </picture>
   </a>
+  <a href="https://arcliquid.xyz/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-arcliquid-dark.svg" />
+      <img src="./assets/link-arcliquid-light.svg" width="156" alt="Arc Liquid ↗" />
+    </picture>
+  </a>
+  <a href="https://ceaselabs.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-cease-dark.svg" />
+      <img src="./assets/link-cease-light.svg" width="156" alt="CEASE Labs ↗" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://offchainsupply.com/"><b>OFFCHAIN SUPPLY ↗</b></a> — First-generation technology &amp; commercialization.
 </p>
 
 <br />
