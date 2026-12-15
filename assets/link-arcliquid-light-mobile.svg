@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="174" viewBox="0 0 320 174" role="img" aria-labelledby="t">
+<title id="t">Arc Liquid — BTC price-touch markets</title>
+<rect x="1" y="1" width="318" height="172" rx="14" fill="#f7f8f2" stroke="#d5e0d9" stroke-width="1.5"/>
+<g transform="translate(47 46) scale(1.04)"><g stroke="#116956" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-26 22Q-10 26 25 -22"/><path d="M-26 16Q-4 18 25 -16"/><path d="M-26 10Q2 10 25 -10"/><path d="M-26 4Q8 2 25 -4"/><path d="M-26 -2Q14 -6 25 2"/><circle cx="7" cy="-19" r="3" stroke="none" fill="#d45624"/></g></g>
+<path d="M277 40l17-17m-16 0h16v16" fill="none" stroke="#116956" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="23" y="111" font-size="34" font-weight="700" fill="#122f30" letter-spacing="-.65">Arc Liquid</text>
+<text x="23" y="148" font-size="21" fill="#40605e">BTC price-touch markets</text></g></svg>
