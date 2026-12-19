@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="114" viewBox="0 0 420 114" role="img" aria-labelledby="t">
 <title id="t">Arc Liquid — BTC price-touch markets</title>
 <rect x="1" y="1" width="418" height="112" rx="14" fill="#0e1a1e" stroke="#273b3e" stroke-width="1.5"/>
-<g transform="translate(52 57) scale(1.04)"><defs><clipPath id="icon"><rect x="-29" y="-29" width="58" height="58" rx="12"/></clipPath></defs><g clip-path="url(#icon)"><rect x="-29" y="-29" width="58" height="58" fill="#fafaf8"/><svg x="-22.0" y="-22.0" width="44" height="44" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 36" fill="#171714">
-  <path d="M0 33C0 16 11 2 28 2c5 0 9 1 13 3C22 3 10 16 9 33H0Z"/>
-  <path d="M12 33C13 15 26 5 43 7 28 10 21 21 21 33h-9Z"/>
-  <path d="M24 33c0-12 8-21 20-23-9 5-11 16-6 23H24Z"/>
+<g transform="translate(52 57) scale(1.04)"><defs><clipPath id="icon"><rect x="-29" y="-29" width="58" height="58" rx="12"/></clipPath></defs><g clip-path="url(#icon)"><rect x="-29" y="-29" width="58" height="58" fill="#fafaf8"/><svg x="-24.0" y="-24.0" width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="#171714">
+  <title>Arc Liquid — Tide</title>
+  <path d="M3 25A21 21 0 0 1 43.8 17C31 10 24 11 15 20C10 25 7 26 3 25Z M4.2 31C17 38 24 37 33 28C38 23 41 22 45 23A21 21 0 0 1 4.2 31Z"/>
 </svg></g></g>
 <path d="M377 40l17-17m-16 0h16v16" fill="none" stroke="#76ddba" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
 <g font-family="Arial,Helvetica,sans-serif">

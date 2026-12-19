@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="650" height="146" viewBox="0 0 650 146" role="img" aria-labelledby="t">
 <title id="t">OFFCHAIN SUPPLY — First-generation technology &amp; commercialization</title>
 <rect x="1" y="1" width="648" height="144" rx="14" fill="#0e1a1e" stroke="#273b3e" stroke-width="1.5"/>
-<g transform="translate(49 72) scale(1.09)"><defs><clipPath id="icon"><rect x="-29" y="-29" width="58" height="58" rx="12"/></clipPath></defs><g clip-path="url(#icon)"><svg x="-29.0" y="-29.0" width="58" height="58" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -14 68 68" fill="#141413">
-  <path fill="#ff5b16" d="M-6-14h68v68H-6Z"/>
-  <g transform="skewX(-19) translate(12 0)">
-    <path fill-rule="evenodd" d="M17 1a15 19 0 1 0 0 38 15 19 0 1 0 0-38Zm0 10a6 9 0 1 0 0 18 6 9 0 1 0 0-18Z"/>
-    <path d="M26 1h5a15 19 0 0 1 0 38h-5C37 31 37 9 26 1Z"/>
+<g transform="translate(49 72) scale(1.09)"><defs><clipPath id="icon"><rect x="-29" y="-29" width="58" height="58" rx="12"/></clipPath></defs><g clip-path="url(#icon)"><rect x="-29" y="-29" width="58" height="58" fill="#fafaf8"/><svg x="-21.0" y="-21.0" width="42" height="42" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#141413">
+  <g id="mark" transform="rotate(-45 50 50)">
+    <path d="M93.301 25H37a12 12 0 0 0-12 12v28H2.303A50 50 0 0 1 93.301 25Z"/>
+    <path d="M6.699 75H63a12 12 0 0 0 12-12V35h22.697A50 50 0 0 1 6.699 75Z"/>
+    <path fill="#ff5b16" d="M35 35h30v30H35Z"/>
   </g>
 </svg></g></g>
 <path d="M607 40l17-17m-16 0h16v16" fill="none" stroke="#76ddba" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
